@@ -1,0 +1,9 @@
+[package]
+name = "host"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+raft = { path = "../raft" }
+kv = { path = "../kv" }
+storage = { path = "../storage" }

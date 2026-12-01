@@ -1,0 +1,6 @@
+[package]
+name = "kv"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]

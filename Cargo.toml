@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = ["crates/raft", "crates/kv", "crates/storage", "crates/host", "crates/checker", "crates/sim", "crates/server"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "MIT"
+
+[profile.release]
+debug = 1
+
+[profile.test]
+opt-level = 2

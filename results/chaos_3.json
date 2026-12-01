@@ -1,0 +1,16 @@
+{
+  "nodes": 3,
+  "seconds": 30,
+  "seed": 3,
+  "seeded_bug": "",
+  "kill9": 7,
+  "sigstop": 1,
+  "partitions": 3,
+  "ops": 214325,
+  "ops_ok": 214304,
+  "acked_writes": 90675,
+  "indeterminate": 21,
+  "linearizable": "Valid",
+  "anomalies": [],
+  "nemesis": ["2.2s kill -9 n3 for 445ms", "3.5s kill -9 n2 for 1590ms", "6.6s kill -9 n2 for 366ms", "8.5s kill -9 n2 for 1582ms", "11.0s isolate n1 from its peers for 1378ms", "13.3s isolate n3 from its peers for 628ms", "15.4s SIGSTOP n1 for 1694ms", "19.3s kill -9 n2 for 1762ms", "23.5s isolate n3 from its peers for 1237ms", "27.2s kill -9 n3 for 1014ms", "29.9s kill -9 n3 for 1774ms"]
+}

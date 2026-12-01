@@ -1,0 +1,19 @@
+[package]
+name = "server"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "raftkv"
+path = "src/main.rs"
+
+[[bin]]
+name = "raftkv-bench"
+path = "src/bench.rs"
+
+[dependencies]
+raft = { path = "../raft" }
+kv = { path = "../kv" }
+storage = { path = "../storage" }
+host = { path = "../host" }
+checker = { path = "../checker" }

@@ -1,0 +1,32 @@
+{
+  "nodes": 3,
+  "seconds": 20,
+  "seed": 2,
+  "seeded_bug": "unsafe-reads",
+  "kill9": 0,
+  "sigstop": 0,
+  "partitions": 8,
+  "ops": 248341,
+  "ops_ok": 248328,
+  "acked_writes": 67745,
+  "indeterminate": 13,
+  "linearizable": "Invalid",
+  "anomalies": [
+    "lost-write key=40: append(8000004919) by p8 acknowledged at t=4466670; a read invoked after that returned 0 values without it",
+    "lost-write key=41: append(7000005009) by p7 acknowledged at t=4481569; a read invoked after that returned 0 values without it",
+    "lost-write key=42: append(8000004896) by p8 acknowledged at t=4459592; a read invoked after that returned 0 values without it",
+    "lost-write key=43: append(7000004963) by p7 acknowledged at t=4461748; a read invoked after that returned 0 values without it",
+    "lost-write key=44: append(8000004906) by p8 acknowledged at t=4462099; a read invoked after that returned 0 values without it"
+  ],
+  "nemesis": [
+    "1.2s isolate n2 from its peers for 347ms",
+    "3.9s isolate n2 from its peers for 994ms",
+    "7.1s isolate n3 from its peers for 394ms",
+    "8.9s isolate n2 from its peers for 1425ms",
+    "12.8s isolate n1 from its peers for 1592ms",
+    "16.3s isolate n3 from its peers for 538ms",
+    "18.9s isolate n2 from its peers for 435ms",
+    "21.3s isolate n2 from its peers for 797ms"
+  ],
+  "attempts_needed": 1
+}

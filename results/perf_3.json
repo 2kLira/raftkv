@@ -1,0 +1,9 @@
+{
+  "nodes": 3,
+  "clients": 16,
+  "cpu_cores": 2,
+  "disk_fsync_ms": {"p50": 0.128, "p99": 0.665},
+  "writes": {"seconds": 10, "ops": 94028, "ops_per_sec": 9403, "latency_ms": {"p50": 1.59, "p99": 3.72, "p999": 16.34}, "timed_out": 0, "ops_per_fsync_cluster_wide": 1.62},
+  "reads": {"seconds": 5, "ops": 148719, "ops_per_sec": 29744, "latency_ms": {"p50": 0.52, "p99": 0.98, "p999": 1.88}, "timed_out": 0},
+  "leader_changes_during_run": 0
+}
